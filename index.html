@@ -17,8 +17,9 @@
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="images/kimpower-logo.png">
-    <link rel="apple-touch-icon" href="images/kimpower-logo.png">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -51,13 +52,13 @@
     <header class="bg-white shadow-sm fixed w-full top-0 z-50">
         <nav class="container mx-auto px-6 py-4">
             <div class="flex justify-between items-center">
-                <a href="https://www.kimpower.se" class="flex items-center gap-3 hover:opacity-80 transition">
-                    <img src="images/kimpower-logo.png" alt="KimPower Logo" class="h-10 w-auto">
-                    <span class="text-2xl font-bold text-blue-900">KimPower</span>
+                <a href="https://www.kimpower.se" class="flex items-center hover:opacity-80 transition">
+                    <img src="images/kimpower-logo-horizontal.svg" alt="KimPower" class="h-12 w-auto">
                 </a>
                 <div class="hidden md:flex space-x-8">
                     <a href="#about" class="text-gray-700 hover:text-blue-600 transition">About</a>
                     <a href="#partners" class="text-gray-700 hover:text-blue-600 transition">Partners</a>
+                    <a href="water-cooled-alternator.html" class="text-gray-700 hover:text-blue-600 transition">Water Cooling</a>
                     <a href="#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a>
                 </div>
                 <a href="#contact" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
@@ -79,7 +80,7 @@
                         Premium alternators designed specifically for sailing boats. Reliable, efficient, and built to withstand marine conditions. 3 kW continous output as standard.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="#about" class="bg-white text-blue-900 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition text-center">
+                        <a href="water-cooled-alternator.html" class="bg-white text-blue-900 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition text-center">
                             Learn More
                         </a>
                         <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-900 transition text-center">
@@ -124,6 +125,36 @@
 							<span class="carousel-indicator" onclick="goToSlide('hero-carousel', 2)"></span>
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Water Cooling? (article teaser) -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-sm font-semibold uppercase tracking-widest text-blue-600 mb-3">Technical article</p>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">Why water cooling?</h2>
+                    <p class="text-lg text-gray-600 mb-4">
+                        A lithium battery bank will pull every amp an alternator can give, for hours on end — and an ordinary air-cooled alternator simply overheats. An alternator turns only 55–60 % of the engine power into electricity; the rest becomes heat that has to go somewhere.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8">
+                        A boat floats in an endless supply of cooling water, which carries away more than 3,000 times as much heat as air. The KimPower system puts that water to work, so the alternator never gets more than hand-warm.
+                    </p>
+                    <a href="water-cooled-alternator.html"
+                       class="inline-flex items-center gap-2 bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
+                        Read the full article
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="bg-gray-50 rounded-xl p-6 shadow-lg border border-gray-100">
+                    <img src="images/diagrams/energy-flow.svg"
+                         alt="Where the engine power goes at 100 A: about 2.4 kW in, 1.4 kW of electricity and about 1 kW of heat"
+                         class="w-full h-auto" loading="lazy">
                 </div>
             </div>
         </div>
@@ -702,9 +733,8 @@
         <div class="container mx-auto px-6">
             <div class="grid md:grid-cols-3 gap-8 mb-8">
                 <div>
-                    <a href="https://www.kimpower.se" class="flex items-center gap-3 mb-4 hover:opacity-80 transition">
-                        <img src="images/kimpower-logo.png" alt="KimPower Logo" class="h-10 w-auto">
-                        <h3 class="text-2xl font-bold">KimPower</h3>
+                    <a href="https://www.kimpower.se" class="inline-flex items-center mb-4 hover:opacity-80 transition">
+                        <img src="images/kimpower-logo-horizontal-white.svg" alt="KimPower" class="h-12 w-auto">
                     </a>
                     <p class="text-gray-400">
                         Premium alternators for sailing boats. Reliable power solutions for your marine adventures.
@@ -715,6 +745,7 @@
                     <ul class="space-y-2 text-gray-400">
                         <li><a href="#about" class="hover:text-white transition">About</a></li>
                         <li><a href="#partners" class="hover:text-white transition">Partners</a></li>
+                        <li><a href="water-cooled-alternator.html" class="hover:text-white transition">Water Cooling</a></li>
                         <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
                     </ul>
                 </div>

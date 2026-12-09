@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <path id="tilde" d="M-16,0 C-11,-8 -5,-8 0,0 S11,8 16,0" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+  </defs>
+  <rect width="1000" height="620" fill="#ffffff"/>
+  <text x="40" y="42" font-size="24" font-weight="700" fill="#0f172a">The water-cooled rectifier</text>
+  <text x="40" y="68" font-size="15" fill="#64748b">Separate diode bridge: AC in from the alternator, DC out to the battery bank</text>
+
+  <g transform="translate(0,40)">
+    <!-- Wires -->
+    <g fill="none" stroke-width="4" stroke-linecap="round">
+      <path d="M130,230 H380" stroke="#7c3aed"/>
+      <path d="M130,280 H380" stroke="#7c3aed"/>
+      <path d="M130,330 H380" stroke="#7c3aed"/>
+      <path d="M620,230 H900" stroke="#dc2626"/>
+      <path d="M620,330 H700" stroke="#1e293b"/>
+      <path d="M800,330 H900" stroke="#1e293b"/>
+      <!-- Coolant ports -->
+      <path d="M450,170 V120" stroke="#2563eb"/>
+      <path d="M550,170 V120" stroke="#2563eb"/>
+      <path d="M450,390 V440" stroke="#2563eb"/>
+      <path d="M550,390 V440" stroke="#2563eb"/>
+    </g>
+    <g fill="#ffffff" stroke="#2563eb" stroke-width="2.5">
+      <rect x="438" y="106" width="24" height="16" rx="4"/>
+      <rect x="538" y="106" width="24" height="16" rx="4"/>
+      <rect x="438" y="438" width="24" height="16" rx="4"/>
+      <rect x="538" y="438" width="24" height="16" rx="4"/>
+    </g>
+    <g stroke="#7c3aed">
+      <use href="#tilde" transform="translate(255,214)"/>
+      <use href="#tilde" transform="translate(255,264)"/>
+      <use href="#tilde" transform="translate(255,314)"/>
+    </g>
+
+    <!-- Rectifier body -->
+    <rect x="380" y="170" width="240" height="220" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="2.5" filter="url(#shadow)"/>
+    <rect x="392" y="182" width="216" height="196" rx="8" fill="none" stroke="#bfdbfe" stroke-width="2" stroke-dasharray="6 5"/>
+    <g stroke="#475569" stroke-width="2" fill="#e2e8f0">
+      <line x1="476" y1="300" x2="524" y2="300"/>
+      <path d="M488,288 L508,300 L488,312 Z"/>
+      <line x1="509" y1="287" x2="509" y2="313"/>
+    </g>
+
+    <!-- Shunt -->
+    <rect x="700" y="312" width="100" height="36" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 4" filter="url(#shadow)"/>
+
+    <!-- Labels -->
+    <g fill="#0f172a" font-size="16" text-anchor="middle">
+      <text x="500" y="222" font-weight="600">Rectifier</text>
+      <text x="500" y="246" font-size="14" fill="#475569">400 A / 1600 V</text>
+      <text x="500" y="346" font-size="13" fill="#475569">3~ AC to DC</text>
+      <text x="500" y="356" font-size="11" fill="#2563eb" dy="16">cooled plate</text>
+
+      <text x="500" y="92" font-size="14" font-weight="600" fill="#1d4ed8">4 coolant ports</text>
+      <text x="500" y="478" font-size="14" fill="#1d4ed8">Use the pair that lets air escape, so no hot spots form</text>
+
+      <text x="130" y="196" font-weight="600" text-anchor="start">From the alternator</text>
+      <text x="130" y="362" font-size="14" fill="#475569" text-anchor="start">3 cables, 35 mm², 65 cm</text>
+
+      <text x="760" y="216" font-weight="600">B+ to fuse and battery</text>
+      <text x="637" y="220" font-size="20" font-weight="700" fill="#dc2626">+</text>
+      <text x="637" y="324" font-size="20" font-weight="700" fill="#1e293b">−</text>
+      <text x="750" y="335" font-size="13" font-weight="600">Shunt 500 A</text>
+      <text x="750" y="372" font-size="13" fill="#475569">optional, prepared</text>
+      <text x="855" y="316" font-weight="600">B− to battery</text>
+    </g>
+
+    <!-- Note -->
+    <rect x="80" y="506" width="840" height="56" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="100" y="530" font-size="14" fill="#334155"><tspan font-weight="600">Mounted apart from the alternator:</tspan> the diode heat stays out of the alternator, and the</text>
+    <text x="100" y="550" font-size="14" fill="#334155">alternator can be installed galvanically isolated from the engine and hull (ideal for steel boats).</text>
+  </g>
+</svg>

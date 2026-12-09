@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" width="1000" height="760" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="760" fill="#ffffff"/>
+  <text x="40" y="42" font-size="24" font-weight="700" fill="#0f172a">Two alternators in series for 24 V</text>
+  <text x="40" y="68" font-size="15" fill="#64748b">One regulator, field windings in series, rectifier outputs in series: up to 6 kW charging</text>
+
+  <g transform="translate(0,50)">
+    <!-- Wires -->
+    <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Field circuit in series -->
+      <path d="M150,150 V248" stroke="#0891b2"/>
+      <path d="M150,352 V448" stroke="#0891b2"/>
+      <path d="M150,552 V590 H40 V110 H60" stroke="#0891b2"/>
+      <!-- AC phases -->
+      <path d="M235,275 H360 M240,300 H360 M235,325 H360" stroke="#7c3aed"/>
+      <path d="M235,475 H360 M240,500 H360 M235,525 H360" stroke="#7c3aed"/>
+      <!-- DC -->
+      <path d="M480,270 H610" stroke="#dc2626"/>
+      <path d="M730,270 H780" stroke="#dc2626"/>
+      <path d="M480,330 H560 V470 H480" stroke="#64748b"/>
+      <path d="M480,530 H780" stroke="#1e293b"/>
+    </g>
+
+    <!-- Components -->
+    <g stroke="#334155" stroke-width="2.5" stroke-linejoin="round">
+      <rect x="60" y="60" width="240" height="90" rx="12" fill="#f8fafc" filter="url(#shadow)"/>
+      <circle cx="180" cy="300" r="60" fill="#fef2f2" stroke="#dc2626" stroke-width="3" filter="url(#shadow)"/>
+      <circle cx="180" cy="500" r="60" fill="#fef2f2" stroke="#dc2626" stroke-width="3" filter="url(#shadow)"/>
+      <rect x="360" y="250" width="120" height="100" rx="10" fill="#f8fafc" filter="url(#shadow)"/>
+      <rect x="360" y="450" width="120" height="100" rx="10" fill="#f8fafc" filter="url(#shadow)"/>
+      <rect x="610" y="256" width="120" height="28" rx="6" fill="#ffffff" filter="url(#shadow)"/>
+      <line x1="622" y1="270" x2="718" y2="270" stroke="#dc2626" stroke-width="2"/>
+      <rect x="780" y="240" width="160" height="320" rx="14" fill="#f0fdf4" stroke="#16a34a" filter="url(#shadow)"/>
+      <rect x="840" y="228" width="40" height="12" rx="3" fill="#16a34a" stroke="#16a34a"/>
+    </g>
+
+    <!-- Labels -->
+    <g fill="#0f172a" font-size="16" text-anchor="middle">
+      <text x="180" y="100" font-weight="600" font-size="18">Regulator</text>
+      <text x="180" y="124" font-size="14" fill="#64748b">One unit for both</text>
+      <text x="160" y="205" font-size="14" fill="#0e7490" text-anchor="start">Field</text>
+      <text x="160" y="405" font-size="14" fill="#0e7490" text-anchor="start">Fields in series</text>
+
+      <text x="180" y="313" font-size="34" font-weight="700" fill="#dc2626">G1</text>
+      <text x="180" y="513" font-size="34" font-weight="700" fill="#dc2626">G2</text>
+
+      <text x="420" y="292" font-weight="600">Rectifier 1</text>
+      <text x="420" y="314" font-size="13" fill="#475569">12 V</text>
+      <text x="420" y="492" font-weight="600">Rectifier 2</text>
+      <text x="420" y="514" font-size="13" fill="#475569">12 V</text>
+      <text x="466" y="264" font-size="16" font-weight="700" fill="#dc2626">+</text>
+      <text x="466" y="346" font-size="16" font-weight="700" fill="#1e293b">−</text>
+      <text x="466" y="465" font-size="16" font-weight="700" fill="#dc2626">+</text>
+      <text x="466" y="546" font-size="16" font-weight="700" fill="#1e293b">−</text>
+
+      <text x="575" y="396" font-size="14" fill="#475569" text-anchor="start">Series link</text>
+      <text x="575" y="416" font-size="13" fill="#94a3b8" text-anchor="start">− of 1 to + of 2</text>
+
+      <text x="670" y="244" font-weight="600">Fuse</text>
+
+      <text x="860" y="390" font-weight="700" font-size="18" fill="#166534">LiFePO4</text>
+      <text x="860" y="412" font-size="15" fill="#166534" font-weight="600">24 V bank</text>
+      <text x="860" y="440" font-size="13" fill="#475569">up to 6 kW</text>
+      <text x="800" y="262" font-size="18" font-weight="700" fill="#dc2626">+</text>
+      <text x="800" y="522" font-size="18" font-weight="700" fill="#1e293b">−</text>
+    </g>
+
+    <!-- Legend -->
+    <g font-size="14" fill="#334155">
+      <rect x="40" y="624" width="930" height="46" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+      <g stroke-width="4" stroke-linecap="round">
+        <line x1="62" y1="647" x2="96" y2="647" stroke="#0891b2"/>
+        <line x1="242" y1="647" x2="276" y2="647" stroke="#7c3aed"/>
+        <line x1="422" y1="647" x2="456" y2="647" stroke="#dc2626"/>
+        <line x1="592" y1="647" x2="626" y2="647" stroke="#64748b"/>
+        <line x1="772" y1="647" x2="806" y2="647" stroke="#1e293b"/>
+      </g>
+      <text x="106" y="652">Field excitation</text>
+      <text x="286" y="652">AC phases (3~)</text>
+      <text x="466" y="652">DC positive</text>
+      <text x="636" y="652">Series link</text>
+      <text x="816" y="652">DC negative</text>
+    </g>
+  </g>
+</svg>

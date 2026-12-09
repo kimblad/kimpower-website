@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <linearGradient id="heat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#dc2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="560" fill="#ffffff"/>
+  <text x="40" y="42" font-size="24" font-weight="700" fill="#0f172a">Where the engine power goes</text>
+  <text x="40" y="68" font-size="15" fill="#64748b">Alternator charging at 100 A and 14 V, efficiency 55 to 60 %</text>
+
+  <g transform="translate(0,40)">
+    <!-- Input band 240 px = 2.4 kW -->
+    <rect x="60" y="120" width="250" height="240" fill="#94a3b8" fill-opacity="0.35"/>
+    <!-- Electricity band 140 px -->
+    <path d="M430,120 H560 C640,120 640,90 720,90 H780 V230 H720 C640,230 640,260 560,260 H430 Z" fill="#16a34a" fill-opacity="0.8"/>
+    <path d="M780,70 L830,160 L780,250 Z" fill="#16a34a" fill-opacity="0.8"/>
+    <!-- Heat band 100 px -->
+    <path d="M430,260 H560 C640,260 640,310 720,310 H780 V410 H720 C640,410 640,360 560,360 H430 Z" fill="url(#heat)" fill-opacity="0.85"/>
+    <path d="M780,295 L820,360 L780,425 Z" fill="#dc2626" fill-opacity="0.85"/>
+
+    <!-- Alternator block -->
+    <rect x="310" y="100" width="120" height="280" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="3" filter="url(#shadow)"/>
+    <text x="370" y="232" font-size="40" font-weight="700" fill="#dc2626" text-anchor="middle">G</text>
+    <text x="370" y="262" font-size="13" fill="#7f1d1d" text-anchor="middle">Alternator</text>
+
+    <!-- Labels -->
+    <g fill="#0f172a">
+      <text x="185" y="228" font-size="16" font-weight="600" text-anchor="middle">Engine power in</text>
+      <text x="185" y="256" font-size="22" font-weight="700" text-anchor="middle">about 2.4 kW</text>
+      <text x="185" y="280" font-size="13" fill="#475569" text-anchor="middle">via belt and pulley</text>
+
+      <text x="850" y="150" font-size="16" font-weight="600">Electricity</text>
+      <text x="850" y="176" font-size="22" font-weight="700" fill="#15803d">1.4 kW</text>
+      <text x="850" y="198" font-size="13" fill="#475569">100 A to the battery</text>
+
+      <text x="840" y="350" font-size="16" font-weight="600">Heat</text>
+      <text x="840" y="376" font-size="22" font-weight="700" fill="#dc2626">about 1 kW</text>
+      <text x="840" y="398" font-size="13" fill="#475569">must be cooled away</text>
+    </g>
+
+    <!-- Note -->
+    <rect x="60" y="440" width="880" height="56" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="80" y="465" font-size="14" fill="#334155"><tspan font-weight="600">At 200 A</tspan> (high-output alternator) the same split gives about 2.8 kW of electricity</text>
+    <text x="80" y="485" font-size="14" fill="#334155">and about 2 kW of heat, in the same small housing.</text>
+  </g>
+</svg>

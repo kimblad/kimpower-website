@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 726" width="1000" height="726" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <path id="tilde" d="M-16,0 C-11,-8 -5,-8 0,0 S11,8 16,0" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="726" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="40" y="42" font-size="24" font-weight="700" fill="#0f172a">KimPower alternator: electrical overview</text>
+  <text x="40" y="68" font-size="15" fill="#64748b">Regulator-controlled field, external rectifier and fused DC output to a LiFePO4 battery</text>
+
+  <g transform="translate(0,50)">
+
+    <!-- ============ WIRES ============ -->
+    <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Field wires: regulator to alternator -->
+      <path d="M180,170 V336" stroke="#0891b2"/>
+      <path d="M210,170 V338" stroke="#0891b2"/>
+
+      <!-- Three AC phases: alternator to rectifier -->
+      <path d="M268,375 H440" stroke="#7c3aed"/>
+      <path d="M285,430 H440" stroke="#7c3aed"/>
+      <path d="M268,485 H440" stroke="#7c3aed"/>
+
+      <!-- Tacho signal (W) tapped from one phase -->
+      <path d="M390,375 V290" stroke="#f59e0b" stroke-width="3"/>
+
+      <!-- DC positive via fuse -->
+      <path d="M560,400 H640" stroke="#dc2626"/>
+      <path d="M800,400 H840" stroke="#dc2626"/>
+
+      <!-- DC negative -->
+      <path d="M560,490 H840" stroke="#1e293b"/>
+    </g>
+
+    <!-- Phase symbols -->
+    <g stroke="#7c3aed">
+      <use href="#tilde" transform="translate(330,357)"/>
+      <use href="#tilde" transform="translate(330,412)"/>
+      <use href="#tilde" transform="translate(330,467)"/>
+    </g>
+
+    <!-- Junction for tacho tap -->
+    <circle cx="390" cy="375" r="5.5" fill="#7c3aed"/>
+
+    <!-- ============ COMPONENTS ============ -->
+    <g stroke="#334155" stroke-width="2.5" stroke-linejoin="round">
+
+      <!-- Regulator -->
+      <rect x="60" y="60" width="270" height="110" rx="12" fill="#f8fafc" filter="url(#shadow)"/>
+
+      <!-- Tacho -->
+      <circle cx="390" cy="260" r="30" fill="#fffbeb" stroke="#d97706" filter="url(#shadow)"/>
+      <path d="M390,260 L405,246" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="390" cy="260" r="3.5" fill="#d97706" stroke="none"/>
+
+      <!-- Alternator -->
+      <circle cx="190" cy="430" r="95" fill="#fef2f2" stroke="#dc2626" stroke-width="3" filter="url(#shadow)"/>
+
+      <!-- Rectifier -->
+      <rect x="440" y="330" width="120" height="200" rx="12" fill="#f8fafc" filter="url(#shadow)"/>
+      <!-- small diode symbol -->
+      <g stroke="#475569" stroke-width="2" fill="#e2e8f0">
+        <line x1="482" y1="440" x2="518" y2="440"/>
+        <path d="M490,430 L506,440 L490,450 Z"/>
+        <line x1="507" y1="429" x2="507" y2="451"/>
+      </g>
+
+      <!-- Fuse -->
+      <rect x="640" y="386" width="160" height="28" rx="6" fill="#ffffff" filter="url(#shadow)"/>
+      <line x1="652" y1="400" x2="788" y2="400" stroke="#dc2626" stroke-width="2"/>
+
+      <!-- LiFePO4 battery -->
+      <rect x="840" y="320" width="130" height="220" rx="14" fill="#f0fdf4" stroke="#16a34a" filter="url(#shadow)"/>
+      <rect x="885" y="308" width="40" height="12" rx="3" fill="#16a34a" stroke="#16a34a"/>
+    </g>
+
+    <!-- ============ LABELS ============ -->
+    <g fill="#0f172a" font-size="16" text-anchor="middle">
+      <text x="195" y="112" font-weight="600" font-size="18">Regulator</text>
+      <text x="195" y="136" font-size="14" fill="#64748b">Field current control</text>
+      <text x="222" y="258" font-size="14" fill="#0e7490" text-anchor="start">Field</text>
+
+      <text x="190" y="446" font-size="44" font-weight="700" fill="#dc2626">G</text>
+      <text x="190" y="555" font-weight="600">Alternator</text>
+      <text x="190" y="575" font-size="14" fill="#475569">3-phase</text>
+
+      <text x="435" y="266" font-weight="600" text-anchor="start">Tacho</text>
+      <text x="402" y="337" font-size="14" font-weight="600" fill="#b45309" text-anchor="start">W</text>
+
+      <text x="500" y="358" font-weight="600">Rectifier</text>
+      <text x="538" y="408" font-size="22" font-weight="700" fill="#dc2626">+</text>
+      <text x="538" y="498" font-size="22" font-weight="700" fill="#1e293b">−</text>
+
+      <text x="720" y="374" font-weight="600">Fuse</text>
+      <text x="720" y="436" font-size="14" fill="#475569">350 A</text>
+
+      <text x="905" y="437" font-weight="700" font-size="18" fill="#166534">LiFePO4</text>
+      <text x="905" y="458" font-size="14" fill="#475569">Battery</text>
+      <text x="858" y="390" font-size="18" font-weight="700" fill="#dc2626">+</text>
+      <text x="858" y="482" font-size="18" font-weight="700" fill="#1e293b">−</text>
+    </g>
+
+    <!-- ============ LEGEND ============ -->
+    <g font-size="14" fill="#334155">
+      <rect x="40" y="610" width="930" height="46" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+      <g stroke-width="4" stroke-linecap="round">
+        <line x1="62" y1="633" x2="96" y2="633" stroke="#0891b2"/>
+        <line x1="242" y1="633" x2="276" y2="633" stroke="#7c3aed"/>
+        <line x1="432" y1="633" x2="466" y2="633" stroke="#f59e0b"/>
+        <line x1="612" y1="633" x2="646" y2="633" stroke="#dc2626"/>
+        <line x1="792" y1="633" x2="826" y2="633" stroke="#1e293b"/>
+      </g>
+      <text x="106" y="638">Field excitation</text>
+      <text x="286" y="638">AC phases (3~)</text>
+      <text x="476" y="638">Tacho signal (W)</text>
+      <text x="656" y="638">DC positive</text>
+      <text x="836" y="638">DC negative</text>
+    </g>
+  </g>
+</svg>

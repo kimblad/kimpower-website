@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 800" width="1000" height="800" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <path id="arr" d="M-8,-6.5 L8,0 L-8,6.5 Z"/>
+    <linearGradient id="hxCoolant" gradientUnits="userSpaceOnUse" x1="0" y1="435" x2="0" y2="300">
+      <stop offset="0" stop-color="#dc2626"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <pattern id="mesh" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#cbd5e1" stroke-width="1.5"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="800" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="40" y="42" font-size="24" font-weight="700" fill="#0f172a">KimPower water-cooled alternator</text>
+  <text x="40" y="68" font-size="15" fill="#64748b">Cooling principle: closed coolant loop with external heat exchanger</text>
+
+  <g transform="translate(0,50)">
+
+    <!-- ============ HOUSINGS (drawn under pipes) ============ -->
+    <g stroke="#334155" stroke-width="2.5" stroke-linejoin="round">
+      <rect x="40" y="215" width="210" height="345" rx="14" fill="#f8fafc" filter="url(#shadow)"/>
+      <rect x="450" y="215" width="140" height="170" rx="12" fill="#f8fafc" filter="url(#shadow)"/>
+      <line x1="520" y1="228" x2="520" y2="372" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+    </g>
+
+    <!-- ============ PIPES ============ -->
+    <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Sea water: inlet up to strainer -->
+      <path d="M360,682 V150" stroke="#0891b2"/>
+      <!-- Sea water: strainer to heat exchanger and through it -->
+      <path d="M420,150 V250 H485 V350 H420 V470 H368 A8,8 0 0 0 352,470 H179" stroke="#0891b2"/>
+
+      <!-- Coolant: inside heat exchanger, hot in at bottom, cold out at top -->
+      <path d="M555,385 V250" stroke="url(#hxCoolant)"/>
+      <!-- Coolant: cold, to expansion vessel and pump -->
+      <path d="M555,250 H900 V461" stroke="#2563eb"/>
+      <path d="M790,205 V250" stroke="#2563eb"/>
+      <!-- Coolant: pump to rectifier -->
+      <path d="M866,495 H820" stroke="#2563eb"/>
+      <!-- Coolant: rectifier to alternator (warm) -->
+      <path d="M680,495 H598" stroke="#f59e0b"/>
+      <!-- Coolant: alternator back to heat exchanger (hot) -->
+      <path d="M555,470 V385" stroke="#dc2626"/>
+    </g>
+
+    <!-- Junction -->
+    <circle cx="790" cy="250" r="5.5" fill="#2563eb"/>
+
+    <!-- Flow arrows -->
+    <use href="#arr" xlink:href="#arr" fill="#0891b2" transform="translate(360,615) rotate(-90)"/>
+    <use href="#arr" xlink:href="#arr" fill="#0891b2" transform="translate(420,200) rotate(90)"/>
+    <use href="#arr" xlink:href="#arr" fill="#0891b2" transform="translate(420,412) rotate(90)"/>
+    <use href="#arr" xlink:href="#arr" fill="#0891b2" transform="translate(275,470) rotate(180)"/>
+    <use href="#arr" xlink:href="#arr" fill="#2563eb" transform="translate(690,250)"/>
+    <use href="#arr" xlink:href="#arr" fill="#2563eb" transform="translate(900,360) rotate(90)"/>
+    <use href="#arr" xlink:href="#arr" fill="#2563eb" transform="translate(844,495) rotate(180)"/>
+    <use href="#arr" xlink:href="#arr" fill="#f59e0b" transform="translate(640,495) rotate(180)"/>
+    <use href="#arr" xlink:href="#arr" fill="#dc2626" transform="translate(555,428) rotate(-90)"/>
+
+    <!-- ============ COMPONENTS ============ -->
+    <g stroke="#334155" stroke-width="2.5" stroke-linejoin="round">
+
+      <!-- Engine -->
+      <line x1="145" y1="350" x2="145" y2="436"/>
+      <circle cx="145" cy="320" r="30" fill="#ffffff"/>
+      <circle cx="145" cy="470" r="34" fill="#ffffff"/>
+      <path d="M145,438 L173,488 H117 Z" fill="#e2e8f0"/>
+
+      <!-- Strainer -->
+      <rect x="300" y="90" width="160" height="60" rx="8" fill="url(#mesh)" filter="url(#shadow)"/>
+      <rect x="300" y="90" width="160" height="16" rx="6" fill="#e2e8f0"/>
+
+      <!-- External heat exchanger -->
+
+      <!-- Expansion vessel -->
+      <rect x="770" y="115" width="40" height="90" rx="14" fill="#f8fafc" filter="url(#shadow)"/>
+      <line x1="776" y1="150" x2="804" y2="150" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 4"/>
+
+      <!-- Brushless pump -->
+      <circle cx="900" cy="495" r="34" fill="#ffffff" filter="url(#shadow)"/>
+      <path d="M867,495 L917,467 V523 Z" fill="#dbeafe"/>
+
+      <!-- Rectifier -->
+      <rect x="680" y="470" width="140" height="50" rx="8" fill="#fffbeb" stroke="#d97706" filter="url(#shadow)"/>
+
+      <!-- Alternator -->
+      <circle cx="555" cy="520" r="50" fill="#fef2f2" stroke="#dc2626" stroke-width="3" filter="url(#shadow)"/>
+
+      <!-- Sea water inlet (through-hull) -->
+      <line x1="320" y1="704" x2="400" y2="704" stroke="#0891b2" stroke-width="2" stroke-dasharray="10 6"/>
+      <path d="M340,704 A20,20 0 0 1 380,704 Z" fill="#ecfeff"/>
+    </g>
+
+    <!-- ============ LABELS ============ -->
+    <g fill="#0f172a" font-size="16" text-anchor="middle">
+      <text x="145" y="248" font-weight="600" font-size="17">Engine</text>
+      <text x="145" y="327" font-size="20" font-weight="600" fill="#334155">M</text>
+      <text x="145" y="530" font-size="14" fill="#475569">Raw water pump</text>
+
+      <text x="380" y="78" font-weight="600">Strainer</text>
+
+      <text x="545" y="203" font-weight="600">External heat exchanger</text>
+
+      <text x="790" y="103" font-weight="600">Expansion vessel</text>
+
+      <text x="750" y="501" font-weight="600" fill="#92400e">Rectifier</text>
+
+      <text x="555" y="529" font-size="26" font-weight="700" fill="#dc2626">G</text>
+      <text x="555" y="598" font-weight="600">Alternator</text>
+
+      <text x="900" y="555" font-weight="600">Brushless pump</text>
+      <text x="900" y="575" font-size="14" fill="#475569">12 V</text>
+
+      <text x="360" y="730" font-weight="600">Sea water inlet</text>
+    </g>
+
+    <!-- ============ LEGEND ============ -->
+    <g font-size="14" fill="#334155">
+      <rect x="640" y="612" width="320" height="110" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+      <g stroke-width="4" stroke-linecap="round">
+        <line x1="660" y1="637" x2="700" y2="637" stroke="#0891b2"/>
+        <line x1="660" y1="661" x2="700" y2="661" stroke="#2563eb"/>
+        <line x1="660" y1="685" x2="700" y2="685" stroke="#f59e0b"/>
+        <line x1="660" y1="709" x2="700" y2="709" stroke="#dc2626"/>
+      </g>
+      <text x="714" y="642">Sea water (raw water circuit)</text>
+      <text x="714" y="666">Coolant, cooled</text>
+      <text x="714" y="690">Coolant, warmed by rectifier</text>
+      <text x="714" y="714">Coolant, heated by alternator</text>
+    </g>
+  </g>
+</svg>
